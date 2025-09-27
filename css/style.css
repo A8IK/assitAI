@@ -224,7 +224,7 @@ body {
 }
 
 
-/* Hero Content - Fixed positioning and font weight */
+/* Hero Content*/
 .hero-container {
     max-width: 1400px;
     margin: 0 auto;
@@ -504,7 +504,7 @@ body {
 }
 
 
-/* AI Solutions Section - Updated to match exact design */
+/* AI Solutions Section  */
 .ai-solutions-section {
     padding: 120px 0;
     background: linear-gradient(135deg, #0a0a0a 0%, #1a0d2e 50%, #0a0a0a 100%);
@@ -810,5 +810,251 @@ body {
     
     .second-image-card {
         max-width: 400px;
+    }
+}
+
+/* Features Section */
+.features-section {
+    padding: 120px 0;
+    background: linear-gradient(135deg, #1a0d2e 0%, #2d1b69 50%, #1a0d2e 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.features-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    overflow: visible;
+}
+
+/* Section Header */
+.features-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 4rem;
+    align-items: flex-start;
+    width: 1400px;
+}
+
+.features-title {
+    font-size: 3.2rem;
+    font-weight: 300;
+    line-height: 1.4;
+    color: #ffffff;
+    margin: 0;
+    font-family: var(--font-primary);
+}
+
+.features-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+    margin: 0;
+    padding-top: 1rem;
+    padding-left: 25rem !important;
+    width:700px;
+}
+
+/* Carousel Container */
+.carousel-container {
+    position: relative;
+    overflow: visible;
+    width: 100%;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 2rem;
+    animation: slide 20s linear infinite;
+    width: calc(200% + 2rem);
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.carousel-track:hover {
+    animation-play-state: paused;
+}
+
+/* Feature Cards */
+.feature-card {
+    flex: 0 0 380px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    pointer-events: auto;
+}
+
+.feature-card * {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+.view-details {
+    user-select: auto;
+    -webkit-user-select: auto;
+    -moz-user-select: auto;
+    -ms-user-select: auto;
+    pointer-events: auto;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.feature-card-header {
+    margin-bottom: 1.5rem;
+}
+
+.feature-card-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+    font-family: var(--font-primary);
+}
+
+.feature-card-description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 1.5rem;
+}
+
+.view-details {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #8b5cf6;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.view-details:hover {
+    color: #a78bfa;
+    transform: translateX(4px);
+}
+
+.view-details::after {
+    content: '→';
+    transition: transform 0.3s ease;
+}
+
+.view-details:hover::after {
+    transform: translateX(4px);
+}
+
+/* Feature Image */
+.feature-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-image img {
+    transform: scale(1.05);
+}
+
+/* Image overlays for different cards */
+.feature-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.2) 0%, rgba(59, 130, 246, 0.2) 100%);
+    z-index: 1;
+}
+
+.feature-card:nth-child(2) .feature-image::before {
+    background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(16, 185, 129, 0.2) 100%);
+}
+
+.feature-card:nth-child(3) .feature-image::before {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(245, 158, 11, 0.2) 100%);
+}
+
+/* Carousel Animation */
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .features-header {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .features-title {
+        font-size: 2.5rem;
+    }
+
+    .features-description {
+        padding-top: 0;
+    }
+
+    .feature-card {
+        flex: 0 0 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .features-section {
+        padding: 80px 0;
+    }
+
+    .features-container {
+        padding: 0 1rem;
+    }
+
+    .features-title {
+        font-size: 2rem;
+    }
+
+    .feature-card {
+        flex: 0 0 280px;
+        padding: 1.5rem;
+    }
+
+    .carousel-track {
+        gap: 1rem;
     }
 }
