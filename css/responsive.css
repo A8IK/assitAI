@@ -1,0 +1,261 @@
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .floating-top-right {
+        width: 140px;
+        height: 140px;
+        right: 2%;
+    }
+    
+    .floating-bottom-left {
+        width: 120px;
+        height: 120px;
+        left: 2%;
+    }
+    
+    .hero-container {
+        gap: 3rem;
+    }
+    
+    .nav-container {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 968px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+    }
+    
+    .hero-content {
+        order: 1;
+        max-width: none;
+    }
+    
+    .hero-dashboard {
+        order: 2;
+    }
+    
+    .floating-top-right {
+        top: 5%;
+        right: 5%;
+        width: 100px;
+        height: 100px;
+    }
+    
+    .floating-bottom-left {
+        bottom: 10%;
+        left: 5%;
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: rgba(26, 27, 62, 0.98);
+        backdrop-filter: blur(10px);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 2rem 0;
+        gap: 1rem;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+    
+    .nav-cta {
+        display: none;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        padding: 100px 0 60px;
+    }
+    
+    .hero-container {
+        padding: 0 1rem;
+        gap: 2.5rem;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .hero-description {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    
+    .floating-top-right {
+        display: none;
+    }
+    
+    .floating-bottom-left {
+        bottom: 5%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60px;
+        height: 60px;
+        opacity: 0.5;
+    }
+    
+    .dashboard-container {
+        transform: perspective(1000px) rotateX(5deg) rotateY(-5deg);
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-container {
+        padding: 0 1rem;
+    }
+    
+    .hero-container {
+        padding: 0 0.5rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-description {
+        font-size: 0.95rem;
+    }
+    
+    .floating-bottom-left {
+        display: none;
+    }
+}
+
+
+/* Brand Carousel Responsive */
+@media (max-width: 1024px) {
+    .brands-section::before,
+    .brands-section::after {
+        width: 100px;
+    }
+
+    .brands-container {
+        gap: 8px; 
+    }
+
+    
+    .brands-track {
+        gap: 40px;
+        padding: 0 20px;
+    }
+    
+    .brand-item {
+        height: 100px;
+        padding: 25px;
+    }
+    
+    .brand-logo {
+        height: 50px;
+        max-width: 180px;
+    }
+}
+
+@media (max-width: 768px) {
+    .brands-section {
+        padding: 60px 0;
+    }
+    
+    .brands-container {
+        gap: 8px;
+    }
+    
+    .brands-section::before,
+    .brands-section::after {
+        width: 50px;
+    }
+    
+    .brands-track {
+        gap: 30px;
+        padding: 0 15px;
+        animation-duration: 25s !important;
+    }
+    
+    .brands-row-ltr .brands-track {
+        animation-duration: 28s !important;
+    }
+    
+    .brand-item {
+        height: 60px;
+        padding: 10px;
+    }
+    
+    .brand-logo {
+        height: 30px;
+        max-width: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brands-section {
+        padding: 40px 0;
+    }
+    
+    .brands-container {
+        gap: 8px;
+    }
+    
+    .brands-track {
+        gap: 20px;
+        padding: 0 10px;
+        animation-duration: 20s !important;
+    }
+    
+    .brands-row-ltr .brands-track {
+        animation-duration: 22s !important;
+    }
+    
+    .brand-item {
+        height: 50px;
+        padding: 8px;
+    }
+    
+    .brand-logo {
+        height: 25px;
+        max-width: 80px;
+    }
+}
